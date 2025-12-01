@@ -1,0 +1,266 @@
+systeminfo:
+
+Host Name:                 DESKTOP-4K365F7
+OS Name:                   Microsoft Windows 10 Pro
+OS Version:                10.0.19045 N/A Build 19045
+OS Manufacturer:           Microsoft Corporation
+OS Configuration:          Standalone Workstation
+OS Build Type:             Multiprocessor Free
+Registered Owner:          edward
+Registered Organization:   
+Product ID:                00330-80000-00000-AA032
+Original Install Date:     11/25/2025, 4:33:37 PM
+System Boot Time:          11/27/2025, 4:10:31 PM
+System Manufacturer:       innotek GmbH
+System Model:              VirtualBox
+System Type:               x64-based PC
+Processor(s):              1 Processor(s) Installed.
+                           [01]: Intel64 Family 6 Model 140 Stepping 1 GenuineIntel ~2995 Mhz
+BIOS Version:              innotek GmbH VirtualBox, 12/1/2006
+Windows Directory:         C:\Windows
+System Directory:          C:\Windows\system32
+Boot Device:               \Device\HarddiskVolume1
+System Locale:             en-us;English (United States)
+Input Locale:              en-us;English (United States)
+Time Zone:                 (UTC-08:00) Pacific Time (US & Canada)
+Total Physical Memory:     4,614 MB
+Available Physical Memory: 2,764 MB
+Virtual Memory: Max Size:  6,150 MB
+Virtual Memory: Available: 4,399 MB
+Virtual Memory: In Use:    1,751 MB
+Page File Location(s):     D:\pagefile.sys
+Domain:                    WORKGROUP
+Logon Server:              \\DESKTOP-4K365F7
+Hotfix(s):                 7 Hotfix(s) Installed.
+                           [01]: KB5066135
+                           [02]: KB5011048
+                           [03]: KB5015684
+                           [04]: KB5066791
+                           [05]: KB5014032
+                           [06]: KB5032907
+                           [07]: KB5066790
+Network Card(s):           1 NIC(s) Installed.
+                           [01]: Intel(R) PRO/1000 MT Desktop Adapter
+                                 Connection Name: Ethernet
+                                 DHCP Enabled:    Yes
+                                 DHCP Server:     10.0.2.2
+                                 IP address(es)
+                                 [01]: 10.0.2.15
+                                 [02]: fe80::569:a9a8:83b6:b484
+                                 [03]: fd17:625c:f037:2:d9ec:2267:1104:7844
+                                 [04]: fd17:625c:f037:2:ac91:e48b:3103:d22d
+Hyper-V Requirements:      A hypervisor has been detected. Features required for Hyper-V will not be displayed.
+
+chkdsk:
+The type of the file system is NTFS.
+
+WARNING!  /F parameter not specified.
+Running CHKDSK in read-only mode.
+
+Stage 1: Examining basic file system structure ...
+Progress: 0 of 256 done; Stage:  0%; Total:  4%; ETA:   0:00:02    
+Progress: 256 of 256 done; Stage: 100%; Total: 13%; ETA:   0:00:02 .  
+                                                                                       
+                                                                                       
+  256 file records processed.                                                        
+
+File verification completed.
+ Phase duration (File record verification): 4.81 milliseconds.
+Progress: 0 of 0 done; Stage: 99%; Total: 33%; ETA:   0:00:02 .. 
+                                                                                       
+                                                                                       
+  0 large file records processed.                                   
+
+ Phase duration (Orphan file record recovery): 3.37 milliseconds.
+Progress: 0 of 0 done; Stage: 99%; Total: 33%; ETA:   0:00:02 ...
+                                                                                       
+                                                                                       
+  0 bad file records processed.                                     
+
+ Phase duration (Bad file record checking): 0.12 milliseconds.
+
+Stage 2: Examining file name linkage ...
+Progress: 22 of 22 done; Stage: 100%; Total: 62%; ETA:   0:00:01    
+                                                                                       
+                                                                                       
+  22 reparse records processed.                                      
+
+Progress: 332 of 332 done; Stage: 100%; Total: 66%; ETA:   0:00:01 .  
+                                                                                       
+                                                                                       
+  332 index entries processed.                                                       
+
+Index verification completed.
+ Phase duration (Index verification): 3.79 milliseconds.
+Progress: 0 of 0 done; Stage: 99%; Total: 66%; ETA:   0:00:01 .. 
+                                                                                       
+                                                                                       
+  0 unindexed files scanned.                                        
+
+ Phase duration (Orphan reconnection): 0.16 milliseconds.
+Progress: 0 of 0 done; Stage: 99%; Total: 66%; ETA:   0:00:01 ...
+                                                                                       
+                                                                                       
+  0 unindexed files recovered to lost and found.                    
+
+ Phase duration (Orphan recovery to lost and found): 0.05 milliseconds.
+Progress: 22 of 22 done; Stage: 100%; Total: 67%; ETA:   0:00:01    
+                                                                                       
+                                                                                       
+  22 reparse records processed.                                      
+
+ Phase duration (Reparse point and Object ID verification): 0.51 milliseconds.
+
+Stage 3: Examining security descriptors ...
+Security descriptor verification completed.
+ Phase duration (Security descriptor verification): 3.35 milliseconds.
+Progress: 0 of 0 done; Stage: 100%; Total: 99%; ETA:   0:00:00 .  
+                                                                                       
+                                                                                       
+  38 data files processed.                                           
+
+ Phase duration (Data attribute verification): 0.13 milliseconds.
+
+Windows has scanned the file system and found no problems.
+No further action is required.
+
+  31947775 KB total disk space.
+   1630052 KB in 58 files.
+        88 KB in 40 indexes.
+         0 KB in bad sectors.
+     45167 KB in use by the system.
+     43520 KB occupied by the log file.
+  30272468 KB available on disk.
+
+      4096 bytes in each allocation unit.
+   7986943 total allocation units on disk.
+   7568117 allocation units available on disk.
+Total duration: 16.52 milliseconds (16 ms).
+
+tasklist:
+
+Image Name                     PID Session Name        Session#    Mem Usage
+========================= ======== ================ =========== ============
+System Idle Process              0 Services                   0          8 K
+System                           4 Services                   0        148 K
+Registry                        92 Services                   0     80,080 K
+smss.exe                       332 Services                   0      1,244 K
+csrss.exe                      432 Services                   0      5,372 K
+wininit.exe                    516 Services                   0      7,144 K
+csrss.exe                      524 Console                    1      5,588 K
+winlogon.exe                   608 Console                    1     11,572 K
+services.exe                   652 Services                   0     10,020 K
+lsass.exe                      668 Services                   0     19,692 K
+svchost.exe                    772 Services                   0     32,384 K
+fontdrvhost.exe                792 Console                    1      5,864 K
+fontdrvhost.exe                800 Services                   0      4,096 K
+svchost.exe                    888 Services                   0     14,344 K
+svchost.exe                    940 Services                   0     10,416 K
+svchost.exe                    292 Services                   0     10,124 K
+dwm.exe                        396 Console                    1     61,924 K
+svchost.exe                    528 Services                   0     12,252 K
+svchost.exe                   1076 Services                   0      6,416 K
+svchost.exe                   1084 Services                   0     18,448 K
+svchost.exe                   1124 Services                   0     15,940 K
+svchost.exe                   1132 Services                   0     11,852 K
+svchost.exe                   1232 Services                   0     14,156 K
+svchost.exe                   1280 Services                   0      8,640 K
+svchost.exe                   1300 Services                   0      7,368 K
+svchost.exe                   1364 Services                   0      7,752 K
+svchost.exe                   1372 Services                   0      9,728 K
+svchost.exe                   1580 Services                   0      8,056 K
+svchost.exe                   1588 Services                   0     52,168 K
+svchost.exe                   1596 Services                   0     11,616 K
+svchost.exe                   1612 Services                   0      6,160 K
+Memory Compression            1676 Services                   0     11,880 K
+svchost.exe                   1696 Services                   0      8,444 K
+svchost.exe                   1752 Services                   0      8,020 K
+svchost.exe                   1760 Services                   0     10,388 K
+svchost.exe                   1772 Services                   0      7,724 K
+svchost.exe                   1908 Services                   0     14,152 K
+svchost.exe                   1992 Services                   0     16,096 K
+svchost.exe                   2008 Services                   0      8,368 K
+svchost.exe                   2016 Services                   0      7,824 K
+svchost.exe                   2028 Services                   0      9,728 K
+svchost.exe                   1648 Services                   0     12,744 K
+svchost.exe                   2068 Services                   0      7,648 K
+spoolsv.exe                   2156 Services                   0     15,824 K
+svchost.exe                   2208 Services                   0     19,712 K
+svchost.exe                   2248 Services                   0      8,236 K
+svchost.exe                   2468 Services                   0      7,348 K
+svchost.exe                   2476 Services                   0      8,676 K
+svchost.exe                   2536 Services                   0     13,924 K
+svchost.exe                   2544 Services                   0     49,676 K
+svchost.exe                   2560 Services                   0     32,464 K
+svchost.exe                   2568 Services                   0     10,112 K
+svchost.exe                   2580 Services                   0     18,324 K
+svchost.exe                   2656 Services                   0      9,284 K
+svchost.exe                   2688 Services                   0      6,968 K
+svchost.exe                   2696 Services                   0      5,976 K
+MsMpEng.exe                   2720 Services                   0    222,544 K
+svchost.exe                   2752 Services                   0     22,340 K
+svchost.exe                   2832 Services                   0     10,920 K
+svchost.exe                   2872 Services                   0      5,792 K
+svchost.exe                   2284 Services                   0     13,236 K
+dllhost.exe                   3252 Services                   0     11,428 K
+SearchIndexer.exe             3328 Services                   0     31,556 K
+svchost.exe                   3708 Services                   0      6,648 K
+MpDefenderCoreService.exe     3728 Services                   0     20,980 K
+dasHost.exe                   3816 Services                   0     12,760 K
+svchost.exe                   3932 Services                   0      7,876 K
+svchost.exe                   2556 Services                   0      8,700 K
+AggregatorHost.exe            3804 Services                   0      7,976 K
+svchost.exe                   4332 Services                   0     17,396 K
+svchost.exe                   4644 Services                   0     19,636 K
+NisSrv.exe                    4808 Services                   0     12,192 K
+sihost.exe                    4912 Console                    1     29,124 K
+svchost.exe                   4920 Console                    1     18,660 K
+svchost.exe                   4944 Console                    1     37,192 K
+taskhostw.exe                 5032 Console                    1     17,876 K
+svchost.exe                   4124 Services                   0      8,348 K
+ctfmon.exe                    2824 Console                    1     21,504 K
+explorer.exe                  4356 Console                    1    197,912 K
+svchost.exe                   4712 Services                   0     16,692 K
+svchost.exe                   5396 Console                    1     19,920 K
+SecurityHealthService.exe     5728 Services                   0     16,840 K
+StartMenuExperienceHost.e     5908 Console                    1     64,760 K
+RuntimeBroker.exe             6108 Console                    1     30,224 K
+svchost.exe                   6116 Services                   0     24,068 K
+svchost.exe                   5776 Services                   0     44,544 K
+SearchApp.exe                 6168 Console                    1    236,232 K
+RuntimeBroker.exe             6292 Console                    1     37,852 K
+svchost.exe                   6580 Services                   0     18,200 K
+svchost.exe                   6672 Services                   0     15,696 K
+SkypeApp.exe                  5460 Console                    1      4,856 K
+SkypeBackgroundHost.exe       5496 Console                    1      1,316 K
+ShellExperienceHost.exe        864 Console                    1     61,124 K
+RuntimeBroker.exe             5140 Console                    1     27,608 K
+RuntimeBroker.exe             3100 Console                    1     16,344 K
+RuntimeBroker.exe             7552 Console                    1     15,880 K
+SecurityHealthSystray.exe     7812 Console                    1      9,548 K
+svchost.exe                   6308 Services                   0     26,980 K
+svchost.exe                   1780 Services                   0      6,556 K
+svchost.exe                   2044 Services                   0     10,372 K
+WinStore.App.exe              7392 Console                    1      1,472 K
+ApplicationFrameHost.exe      4308 Console                    1     30,712 K
+RuntimeBroker.exe             4344 Console                    1      8,108 K
+TextInputHost.exe             7340 Console                    1     39,872 K
+dllhost.exe                   7372 Console                    1     13,032 K
+svchost.exe                   2796 Services                   0     11,304 K
+svchost.exe                    276 Console                    1     13,016 K
+OneDrive.exe                  4952 Console                    1    116,332 K
+OneDrive.Sync.Service.exe     3080 Console                    1     50,096 K
+taskhostw.exe                 6252 Console                    1     13,236 K
+svchost.exe                   5484 Services                   0      6,124 K
+svchost.exe                   4908 Services                   0      6,828 K
+svchost.exe                    816 Services                   0     11,580 K
+svchost.exe                   7008 Services                   0      7,776 K
+smartscreen.exe               8112 Console                    1     23,496 K
+audiodg.exe                   2076 Services                   0     12,008 K
+cmd.exe                       2592 Console                    1      4,624 K
+conhost.exe                   1348 Console                    1     21,356 K
+VSSVC.exe                     1932 Services                   0      9,980 K
+svchost.exe                    452 Services                   0      9,180 K
+WmiPrvSE.exe                  7276 Services                   0     10,184 K
+tasklist.exe                  1272 Console                    1      9,288 K
+

@@ -1,0 +1,1 @@
+Proses 'SearchApp.exe' Menggunakan'236,232 K'Memori di windows virtualbox

@@ -1,0 +1,51 @@
+
+Host Name:                 DESKTOP-4K365F7
+OS Name:                   Microsoft Windows 10 Pro
+OS Version:                10.0.19045 N/A Build 19045
+OS Manufacturer:           Microsoft Corporation
+OS Configuration:          Standalone Workstation
+OS Build Type:             Multiprocessor Free
+Registered Owner:          edward
+Registered Organization:   
+Product ID:                00330-80000-00000-AA032
+Original Install Date:     11/25/2025, 4:33:37 PM
+System Boot Time:          11/27/2025, 4:10:31 PM
+System Manufacturer:       innotek GmbH
+System Model:              VirtualBox
+System Type:               x64-based PC
+Processor(s):              1 Processor(s) Installed.
+                           [01]: Intel64 Family 6 Model 140 Stepping 1 GenuineIntel ~2995 Mhz
+BIOS Version:              innotek GmbH VirtualBox, 12/1/2006
+Windows Directory:         C:\Windows
+System Directory:          C:\Windows\system32
+Boot Device:               \Device\HarddiskVolume1
+System Locale:             en-us;English (United States)
+Input Locale:              en-us;English (United States)
+Time Zone:                 (UTC-08:00) Pacific Time (US & Canada)
+Total Physical Memory:     4,614 MB
+Available Physical Memory: 2,764 MB
+Virtual Memory: Max Size:  6,150 MB
+Virtual Memory: Available: 4,399 MB
+Virtual Memory: In Use:    1,751 MB
+Page File Location(s):     D:\pagefile.sys
+Domain:                    WORKGROUP
+Logon Server:              \\DESKTOP-4K365F7
+Hotfix(s):                 7 Hotfix(s) Installed.
+                           [01]: KB5066135
+                           [02]: KB5011048
+                           [03]: KB5015684
+                           [04]: KB5066791
+                           [05]: KB5014032
+                           [06]: KB5032907
+                           [07]: KB5066790
+Network Card(s):           1 NIC(s) Installed.
+                           [01]: Intel(R) PRO/1000 MT Desktop Adapter
+                                 Connection Name: Ethernet
+                                 DHCP Enabled:    Yes
+                                 DHCP Server:     10.0.2.2
+                                 IP address(es)
+                                 [01]: 10.0.2.15
+                                 [02]: fe80::569:a9a8:83b6:b484
+                                 [03]: fd17:625c:f037:2:d9ec:2267:1104:7844
+                                 [04]: fd17:625c:f037:2:ac91:e48b:3103:d22d
+Hyper-V Requirements:      A hypervisor has been detected. Features required for Hyper-V will not be displayed.
